@@ -1,0 +1,5 @@
+Radiance Mobile RT, 2026-12-26. GPL-3.0-only. Independent, unofficial
+software voxel ray tracer for Fabric. Developed from Radiance Mobile Lite.
+New ray traversal, material, lighting, compositing and renderer code.
+Does not include the upstream Radiance or MCVR native renderer, Minecraft
+classes, or GPU vendor libraries. Source and tests in META-INF/source.

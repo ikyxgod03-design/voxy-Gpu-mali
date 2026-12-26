@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8.7",
+  "package": "id.radiancemobile.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WorldPass"],
+  "injectors": {"defaultRequire": 1}
+}

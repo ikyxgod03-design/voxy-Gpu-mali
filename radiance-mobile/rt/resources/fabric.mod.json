@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "radiance_mobile",
+  "version": "0.2.0-alpha.1+1.21.11",
+  "name": "Radiance Mobile RT (unofficial)",
+  "description": "Local voxel ray tracing for shadows, block lights and reflections in OpenGL. Experimental.",
+  "authors": ["Radiance Mobile RT contributors"],
+  "contributors": ["LJIONG and Interstellarss (MCVR)", "Llya (Android port)"],
+  "environment": "client",
+  "license": "GPL-3.0-only",
+  "mixins": ["radiance_mobile.mixins.json"],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.0",
+    "java": ">=21"
+  },
+  "breaks": {"radiance": "*"}
+}
