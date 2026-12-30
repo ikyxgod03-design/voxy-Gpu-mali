@@ -1,0 +1,23 @@
+// 21 pixels of persistent scene state, updated once per frame by begin.
+uniform sampler2D colortex15;
+vec4 eclipseState(int key) { return texelFetch(colortex15,ivec2(key,0),0); }
+#define customShadowMatrixEclipse (mat4(eclipseState(0),eclipseState(1),eclipseState(2),eclipseState(3)))
+#define customMoonVecEclipse (eclipseState(4).xyz)
+#define customMoonVec2Eclipse (eclipseState(5).xyz)
+#define SC_smallCumulus (eclipseState(6).xy)
+#define SC_largeCumulus (eclipseState(6).zw)
+#define SC_altostratus (eclipseState(7).xy)
+#define SC_cirrus (eclipseState(7).zw)
+#define SC_fog (eclipseState(8).xy)
+#define sunColorEclipse (eclipseState(9).rgb)
+#define moonColorEclipse (eclipseState(10).rgb)
+#define lightSourceColorEclipse (eclipseState(11).rgb)
+#define averageSkyColEclipse (eclipseState(12).rgb)
+#define averageSkyCol_CloudsEclipse (eclipseState(13).rgb)
+#define skyGroundColEclipse (eclipseState(14).rgb)
+#define exposureEclipse (eclipseState(15).x)
+#define rodExposureDepthEclipse (eclipseState(15).yz)
+#define avgBrightnessEclipse (eclipseState(15).w)
+#define avgL2Eclipse (eclipseState(16).x)
+#define albedoSmoothEclipse (eclipseState(16).yzw)
+#define customShadowPerspectiveEclipse (mat4(eclipseState(17),eclipseState(18),eclipseState(19),eclipseState(20)))

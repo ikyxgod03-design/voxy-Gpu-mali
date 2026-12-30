@@ -1,0 +1,93 @@
+Credit to the creators of the entire shader that Eclipse is an edit of:
+
+	Xonk / https://github.com/X0nk/Bliss-Shader
+	Chocapic13 / https://www.curseforge.com/minecraft/customization/chocapic13-shaders
+
+
+
+Credit to the creators of code contributions, various code uses,  or code snippets:
+
+	EminGt / https://github.com/EminGT
+	Gri573 / https://github.com/gri573
+	Null / https://github.com/Null-MC
+	Sasha / https://github.com/WoMspace
+	SixthSurge / https://github.com/sixthsurge
+	Zombye / https://github.com/zombye
+
+
+
+Credit to the translators:
+
+	Nord / nordwhy (discord)
+	Ruri / nakiriruri (discord)
+	YurgenS / yurgens (discord)
+	CReepa / _CReepa_ (discord)
+	Huagege
+
+
+Credit to the people who inspired many changes and ideas, that you NEED to know about:
+	
+	Ambrosia / https://github.com/ambrosia13
+	Rre36 / https://github.com/rre36
+	SixthSurge / https://github.com/sixthsurge
+	EminGt / https://github.com/EminGT
+	Null / https://github.com/Null-MC
+	L4mbads / l4mbads (discord) | https://www.youtube.com/channel/UC-5tMMYBNrGJfp1SMjuAf2w
+
+
+
+Temporal credits entry to people who added more mod support to Bliss:
+	MikiP98 / https://github.com/MikiP98 | Miki-Liki (Modrinth)
+	Benjamin Rühl / https://github.com/benruehl
+	ludo_silver (discord)
+
+
+
+Image credits:
+	Moon Texture from NASA's Scientific Visualization Studio: https://svs.gsfc.nasa.gov/4720/
+	Sun Corona Texture by Luc Viatour / https://Lucnix.be
+
+Eclipse MobileGL V3 Rain (Chocapic13' Shaders edit)
+Base pack: Eclipse MobileGL V2 Compat for 1.21.11, made from Eclipse / Bliss.
+Chocapic13 and Xonk are credited above. Original Eclipse notices are retained.
+Additional source: BlissReforged V2, supplied with this edit.
+Water interaction adapted from lib/interactionGrid.glsl, lib/interactionWater.glsl,
+world0/composite14 and the water surface code in dimensions/all_translucent.fsh.
+Rain normals adapted from lib/eclipse_rain_ripples.glsl and lib/eclipse_wet_surfaces.glsl.
+Raindrop algorithm by Zavie / Ctrl-Alt-Test, https://www.shadertoy.com/view/ldfyzl
+See BLISS-LICENSE.md for the included Bliss notice.
+
+Eclipse MobileGL V4 by ikyXGod (Chocapic13' Shaders edit)
+Based on the provided Eclipse-Unstable By-ikyXGod (MobileGL V3 Rain).
+Retains the shader, asset and ripple credits above and the original license files.
+V4 revisions cover shadow filtering, volumetric light, fog composition and mobile rendering cost.
+
+Eclipse MobileGL V5 Voxy by ikyXGod (Chocapic13' Shaders edit)
+Based on the supplied Eclipse MobileGL project and the V4 revision.
+Voxy shader interface by Cortex and Voxy contributors. Interface references
+include Voxy 0.2.16-beta for 1.21.11 and the supplied BlissReforged V2 Voxy pack.
+V5 adapts terrain, translucent shading, depth reconstruction and distance fog
+to the Eclipse buffers. No mod binary is included.
+
+Eclipse MobileGL V5.1 Voxy by ikyXGod (Chocapic13' Shaders edit)
+Water update based on V5. Shared reflection functions adapt Eclipse's
+existing sky, Fresnel and underwater calculations to the Voxy water pass.
+
+EclipseReforged (Chocapic13' Shaders edit)
+Based on Eclipse MobileGL V5.1 Voxy by ikyXGod, from the supplied archive.
+This revision adds material-based relief, angle-dependent parallax, outdoor
+night lighting and animated auroral arcs shared with the reflected sky.
+The earlier nimitz aurora source and its notices are retained in lib/aurora.glsl.
+The active aurora uses lib/reforged_aurora.glsl.
+
+EclipseReforged spatial upscaling
+The EASU and RCAS implementations in shaders/lib/reforged_easu.glsl and
+shaders/lib/reforged_rcas.glsl adapt AMD FidelityFX Super Resolution 1.
+Copyright (c) 2021 Advanced Micro Devices, Inc. All rights reserved.
+https://github.com/GPUOpen-Effects/FidelityFX-FSR/blob/master/ffx-fsr/ffx_fsr1.h
+The MIT notice for this portion is in FSR-LICENSE.txt.
+
+EclipseReforged Natural Detail (Chocapic13' Shaders edit)
+Based on the supplied EclipseReforged pack. The updates include Natural PBR
+surface reconstruction and a reduced-sample FSR 1 adaptation.
+The AMD notice above and FSR-LICENSE.txt also apply to the updated filters.
