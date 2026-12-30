@@ -1,0 +1,37 @@
+IterationT SuperLite Bright
+Berdasarkan IterationT SuperLite, dengan shader asli iterationT 3.2.0 oleh Tahnass.
+
+Cara pakai
+1. Masukkan IterationT-SuperLite-Bright.zip ke folder shaderpacks di instalasi
+   Minecraft Java yang kamu pakai. Di Zalith, gunakan folder instance yang aktif.
+2. Biarkan ZIP tetap utuh. Pilih IterationT-SuperLite-Bright di menu shader.
+3. Profil SuperLite Terang sudah aktif secara bawaan.
+
+Mengatur terang dan gelap
+  Kecerahan bayangan > Terang memperjelas detail di tempat teduh. Pilih
+  Asli untuk mematikan penyesuaian warna ini tanpa mengubah sumber cahaya.
+  Di Pengaturan cepat, Koreksi pencahayaan dimulai dari +0,33 EV. Pilih
+  0,0 EV jika siang terlalu terang atau +0,67 EV jika masih terasa redup.
+  Untuk gua, atur Cahaya minimum. Untuk luar ruangan saat malam, gunakan
+  Kecerahan malam. Obor dan lampu genggam punya pengaturan terpisah.
+  Penggelapan tepi layar nonaktif secara bawaan.
+
+Profil
+  SuperLite Terang   Awan 3D, bayangan berwarna, pencahayaan pantul (GI),
+                     PBR, pantulan air, kabut volumetrik, TAA dan bloom aktif.
+                     Peta bayangan 1024 dengan jangkauan 96 blok.
+  Hemat              Opsi untuk GPU yang masih kewalahan. Awan tipis dan
+                     pantulan air tetap ada. Awan 3D, GI, PBR tekstur dan
+                     kabut volumetrik nonaktif.
+  Detail             Bayangan, kabut dan pantulan lebih halus. Lebih berat.
+
+Perubahan teknis
+  Profil bawaan menggabungkan kabut air dengan pencahayaan dan menyaring
+  pantulan saat menggabungkannya ke gambar. Dua tahap layar penuh hilang.
+  Salinan data antarbingkai dibatasi ke area yang dipakai. Bloom dan pemetaan
+  warna membaca hasil TAA langsung saat efek perantara tidak diperlukan.
+  Tekstur dasar awan 128 x 128 x 128 memakai RG8, dari 8 MiB menjadi 4 MiB.
+  Pembulatan campuran derau bisa sedikit mengubah tepi awan.
+
+Pengujian memakai OpenGL Mesa dan data adegan sintetis. FPS dan tampilan
+di perangkat bergantung pada GPU, renderer, resolusi dan versi Minecraft.
